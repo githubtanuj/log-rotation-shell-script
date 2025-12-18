@@ -1,3 +1,6 @@
+Log rotation shell script 
+
+
 🟢 1️⃣ Log Rotation Cleanup – Sample Logic (Shell)
 🎯 Goal
 
